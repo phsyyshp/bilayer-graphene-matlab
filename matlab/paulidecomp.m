@@ -1,0 +1,10 @@
+function a=paulidecomp(m)
+A=m(1,1);
+B=m(1,2);
+C=m(2,1);
+D=m(2,2);
+s0=(A+D)/2;
+s1=(B+C)/2;
+s2=1i*(B-C)/2;
+s3=(A-D)/2;
+a=[s0,s1,s2,s3];
