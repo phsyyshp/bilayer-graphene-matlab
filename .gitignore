@@ -1,0 +1,9 @@
+*.asv
+*.mex*
+*.mat
+*.fig
+.DS_Store
+.idea/
+archive/
+slprj/
+codegen/
